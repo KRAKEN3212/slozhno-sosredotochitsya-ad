@@ -2,3 +2,37 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+
+:root {
+  /* Цвета. Основная тема — тёмная («Неон») */
+  --bg-color: #010028;
+  --text-color: #dcbadf;
+  --accent-color: #ff0070;
+  --title-color: #dd00ff;
+  --section-title-color: var(--accent-color);
+  --decor-text-color: var(--bg-color);
+  --control-color: var(--accent-color);
+  --control-hover-color: rgb(255 0 112 / 0.5);
+  --cover-image: url('../images/cover-image-dark.png');
+
+  /* Шрифты */
+  --main-font: 'IBM Plex mono', 'Courier New', monospace;
+  --text-size: 18px;
+  --text-line-height: 1.3;
+  --title-size: clamp(112px, 15vw, 216px);
+
+  /* Отступы для мобильных */
+  --side-padding: 10px;
+  --content-padding-top: 40px;
+  --sections-gap: 60px;
+  --gallery-gap: 10px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --side-padding: 20px;
+    --content-padding-top: 60px;
+    --sections-gap: 80px;
+    --gallery-gap: 20px;
+  }
+}

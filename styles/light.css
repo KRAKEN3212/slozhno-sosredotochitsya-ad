@@ -4,13 +4,41 @@
   переключая тему
 */
 
+/* Светлая тема по настройкам системы (режим «Авто») */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg-color: #ffeef7;
+    --text-color: #3b2f33;
+    --accent-color: #ff8ccc;
+    --title-color: #ffbfe5;
+    --section-title-color: var(--text-color);
+    --decor-text-color: var(--text-color);
+    --control-color: var(--text-color);
+    --control-hover-color: rgb(59 47 51 / 0.4);
+    --cover-image: url('../images/cover-image-light.png');
+  }
+
+  .header__rec {
+    display: none;
+  }
+}
+
 :root.theme-light {
   /* сохраните этот селектор в приведённом виде.
     Так стили написанные ниже будут иметь больший вес,
     чем стили в медиазапросе предпочтений пользователя
   */
+  --bg-color: #ffeef7;
+  --text-color: #3b2f33;
+  --accent-color: #ff8ccc;
+  --title-color: #ffbfe5;
+  --section-title-color: var(--text-color);
+  --decor-text-color: var(--text-color);
+  --control-color: var(--text-color);
+  --control-hover-color: rgb(59 47 51 / 0.4);
+  --cover-image: url('../images/cover-image-light.png');
 }
 
-.theme-light .page {
-  /* Вам также нужно будет написать ряд подобных селекторов */
+.theme-light .header__rec {
+  display: none;
 }
