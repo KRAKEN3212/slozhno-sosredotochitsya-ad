@@ -28,7 +28,7 @@
 
 /* правый верхний уголок */
 .decorated-zone::before {
-  inset-block-start: 20px;
+  inset-block-start: var(--side-padding);
   inset-inline-end: var(--side-padding);
   border-inline-start: none;
   border-block-end: none;
@@ -36,7 +36,7 @@
 
 /* левый нижний уголок */
 .decorated-zone::after {
-  inset-block-end: 20px;
+  inset-block-end: var(--side-padding);
   inset-inline-start: var(--side-padding);
   border-inline-end: none;
   border-block-start: none;
@@ -74,12 +74,12 @@
   flex-direction: column;
   block-size: 100vh;
   min-block-size: 600px;
-  padding: 20px var(--side-padding) 68px;
+  padding: 20px var(--side-padding) 66px;
 }
 
 .header__theme-menu {
   align-self: flex-end;
-  margin-block-start: 53px;
+  margin-block-start: 55px;
 }
 
 .header__theme-menu-list {
@@ -116,7 +116,7 @@
 
 .header__rec {
   position: absolute;
-  inset-block-start: 21px;
+  inset-block-start: calc(var(--side-padding) + 1px);
   inset-inline-end: calc(var(--side-padding) + 5px);
   padding-inline-end: 24px;
   color: var(--accent-color);
@@ -137,7 +137,6 @@
 
 .header__title {
   margin-block-start: auto;
-  margin-inline-start: calc(var(--side-padding) * -1);
   font-size: var(--title-size);
   line-height: 0.85;
   font-weight: bold;
@@ -157,7 +156,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--sections-gap);
-  padding: var(--content-padding-top) var(--side-padding) 60px;
+  padding: var(--content-padding) var(--side-padding);
   background-color: var(--bg-color);
 }
 
@@ -227,6 +226,10 @@
   gap: var(--gallery-gap);
 }
 
+.section_type_gallery {
+  gap: var(--gallery-gap);
+}
+
 .gallery__item_type_sunset {
   aspect-ratio: 5 / 2;
 }
@@ -273,11 +276,15 @@
 @media (min-width: 768px) {
   .header {
     min-block-size: 800px;
-    padding-block-end: 184px;
+    padding-block-end: 183px;
   }
 
   .header__theme-menu {
-    margin-block-start: 171px;
+    margin-block-start: 172px;
+  }
+
+  .header__title {
+    margin-inline-start: calc(var(--side-padding) * -1);
   }
 
   .header__subtitle {
